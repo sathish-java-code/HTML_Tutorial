@@ -1,0 +1,33 @@
+
+.Main-Header{
+
+    /* background-image: url("https://th.bing.com/th/id/R.efaf1c818eeb846f437c1d77e06593fb?rik=%2fRbEgWXzLmDf8w&pid=ImgRaw&r=0");     */
+    height: 100vh;
+    width: 100vw;
+
+    
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 25px;
+        color: rgb(128, 0, 6);
+        font-weight: lighter;
+        text-align:center ;
+    
+}
+.Sub-head{
+
+    text-align: left;
+    text-transform: capitalize;
+}
+table, th, td {
+  border:1px solid black;
+  border-collapse: collapse;
+  text-align: center;
+  border-color: rgb(255, 130, 47);
+  text-transform: capitalize;
+}
+h1{
+    text-align: center;
+    color: blue;
+    background-color: brown;
+    
+}
